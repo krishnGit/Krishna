@@ -7,6 +7,8 @@ collectionOfChar = string.ascii_letters + string.punctuation + string.digits + "
 listOfChar = list(collectionOfChar)
 
 encryptedChar = copy.deepcopy(listOfChar)
+seedNum = ord(encryptedChar[0])  # Seeding the First Char as ASCII
+random.seed(seedNum) # Helps us to Decrypt even after close and open program
 random.shuffle(encryptedChar)
 
 userInput = input("Enter your word to be Encrypted : ")
